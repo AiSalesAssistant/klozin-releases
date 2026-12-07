@@ -2,5 +2,14 @@
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
   <channel>
     <title>Klozin</title>
+    <item>
+      <title>Klozin 1.8.0</title>
+      <pubDate>Mon, 07 Dec 2026 18:03:54 +0000</pubDate>
+      <sparkle:version>1.8.0</sparkle:version>
+      <sparkle:shortVersionString>1.8.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Première version Klozin signée et notarisée : îlot d'appel, agent qui prépare les mises à jour de deal, briefings et relances, alerte de silence pendant l'appel, mises à jour automatiques.</p>]]></description>
+      <enclosure url="https://github.com/AiSalesAssistant/klozin-releases/releases/download/v1.8.0/Klozin-1.8.0.dmg" length="10058855" type="application/octet-stream" sparkle:edSignature="NqnjngOXKthVx5+Kig3PNltxWbFGUL3q62apS5RweqBQGJ5dKgAolwW+37wayJgJifvAASUGl1kNDc7ArV0+BQ=="/>
+    </item>
   </channel>
 </rss>
